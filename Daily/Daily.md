@@ -30,3 +30,4 @@
 - [[2026-12-24]] — Jack streamed but the full Mac disk let only 1 min 40 s be recorded; 2 docs PRs merged in auto-clip-system, no code.
 - [[2026-12-25]] — Christmas, no stream; the Mac disk is still full; 2 docs PRs merged in auto-clip-system, no code.
 - [[2026-12-26]] — No stream; the Mac disk is still full; 2 docs PRs merged in auto-clip-system, no code.
+- [[2026-12-27]] — No stream found; the PC shut off without warning once; the Mac disk is still full; 2 docs PRs merged in auto-clip-system, no code.
